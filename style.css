@@ -1,0 +1,207 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===========================
+   LOGIN PAGE STYLES
+=========================== */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('https://www.theoldcourts.com/wp-content/uploads/2023/09/Copy-of-Your-Guide-To-Getting-Married-at-The-Old-Courts-2-662x388.jpg') no-repeat center center/cover;
+}
+
+.login-card {
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    width: 350px;
+    padding: 2rem;
+    color: white;
+    text-align: center;
+}
+
+.login-card h2 {
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.login-card label {
+    color: white;
+    font-size: 14px;
+    text-align: left;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.login-card input {
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.btn-custom {
+    background: linear-gradient(to right, #469de5, #a6cddf);
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-custom:hover {
+    background: linear-gradient(to right, #98cdd9, #229dce);
+}
+
+#errorMsg {
+    font-size: 13px;
+    margin-top: 5px;
+    color: #ff4d4d;
+}
+
+/* ===========================
+   TODO PAGE STYLES
+=========================== */
+.todo-page {
+    background: url('https://www.theoldcourts.com/wp-content/uploads/2023/09/Copy-of-Your-Guide-To-Getting-Married-at-The-Old-Courts-2-662x388.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.todo-header {
+    background: linear-gradient(to right, #a7ddf6, #4c8cac);
+    padding: 15px 30px;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.todo-header .logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.todo-header .user-info span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Main Centering */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-height: 80vh;
+}
+
+/* Todo Card */
+.todo-card {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    width: 500px;
+    max-width: 90%;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 2rem;
+    border: none;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Task Input */
+#taskInput {
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 10px 0 0 10px;
+    border: 1px solid #ddd;
+}
+
+/* Add Button */
+#addTaskBtn {
+    font-size: 14px;
+    border-radius: 0 10px 10px 0;
+}
+
+/* Task List */
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    margin-bottom: 6px;
+    background: #f8f9fa;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: transform 0.2s ease, background 0.3s ease;
+    animation: fadeIn 0.4s ease;
+}
+
+.list-group-item:hover {
+    background: #e9ecef;
+    transform: scale(1.02);
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    font-style: italic;
+}
+
+/* Alert Messages */
+.alert {
+    font-size: 12px;
+    padding: 6px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* Logout Button */
+#logoutBtn {
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+/* Loading Spinner */
+#loadingSpinner {
+    display: none;
+}
+
+/* Footer */
+.todo-footer {
+    background: rgba(55, 141, 183, 0.75);
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    margin-top: auto;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
